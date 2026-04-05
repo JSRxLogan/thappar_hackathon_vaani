@@ -1,0 +1,10 @@
+[
+  {
+    "role": "user",
+    "text": "hi"
+  },
+  {
+    "role": "ai",
+    "text": "Hello, Logan! Do you want to try some cookies? They're delicious!"
+  }
+]
